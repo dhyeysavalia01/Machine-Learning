@@ -29,7 +29,7 @@ I try to **add new implementations regularly** as part of my learning process.
 - RandomForest Classifier
 - Voting Classifier
 - Voting Regressor
-- Bagging Calssifier
+- Bagging Classifier
 
 
 ---
