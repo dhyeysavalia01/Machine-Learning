@@ -30,6 +30,7 @@ I try to **add new implementations regularly** as part of my learning process.
 - Voting Classifier
 - Voting Regressor
 - Bagging Classifier
+- Baagging Regressor
 
 
 ---
